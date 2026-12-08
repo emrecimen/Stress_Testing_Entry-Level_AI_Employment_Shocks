@@ -10,7 +10,7 @@ The notebook computes what an employment shock at labour market entry would impl
 
 | File | Content |
 |---|---|
-| `cohort_grid_atlas.ipynb` | Notebook: data, model, grid, robustness checks, independent recomputation |
+| `Stress_Testing_Entry-Level_AI_Employment_Shocks.ipynb` | Notebook: data, model, grid, robustness checks, independent recomputation |
 
 ## Data
 
