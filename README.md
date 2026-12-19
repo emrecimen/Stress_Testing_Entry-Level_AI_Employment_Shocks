@@ -35,7 +35,7 @@ The notebook downloads the remaining inputs itself:
 ## How to run
 
 1. Put the data files listed above in the folder of the notebook.
-2. Run `cohort_grid_atlas.ipynb` from top to bottom. It writes its results to the folder `results_grid`.
+2. Run `Stress_Testing_Entry-Level_AI_Employment_Shocks.ipynb` from top to bottom. It writes its results to the folder `results_grid`.
 
 The notebook tests its own results before reporting them and recomputes the central quantities with separately written code (`independent_check.csv`).
 
